@@ -8,7 +8,7 @@ ANE对所有渠道封装成了通用的事件和方法。主要包括`初始化`
 	HeTuGameSDK.SDK_HETU_LOGOUT  注销事件
 	HeTuGameSDK.SDK_HETU_PAY     支付事件
 
-`event.level`为返回的json数据，当所做操作成功时， 数据带data属性， 否则返回error。如:
+`event.level`为返回的json数据，当所做操作成功时， 数据带data属性， 否则返回error。data/error不会同时存在。如:
 
 	{"data":"success"}    成功，数据仅为一个success的字符串
 	{"error":{"code":11,"message":"pay cancel"}}    失败，返回详细的失败信息
@@ -22,7 +22,7 @@ ANE对所有渠道封装成了通用的事件和方法。主要包括`初始化`
 	sdk.addEventListener(StatusEvent.STATUS,statusHandler);
 
 ### 初始化
-某些渠道需要一定的配置，请先完成配置部分，再进行下一步操作。具体请查看[ANE详细使用文档](./配置渠道)
+某些渠道需要一定的配置，请先完成配置部分，再进行下一步操作。具体请查看[如何配置渠道](./配置渠道)
  
 	var init:Object = new Object();
 	init.appId = "xxx";
@@ -36,7 +36,7 @@ ANE对所有渠道封装成了通用的事件和方法。主要包括`初始化`
 |appId		|在渠道平台申请的应用ID				| 有些会放到配置文件中，如果配置文件中有的话代码中可以不传
 |appKey		|在渠道平台申请的应用Key				| 同上。范指渠道分配的用于客户端的key，如gamekey等
 
-> 如果要使用本项目的Demo进行测试请参考[Demo相关参数](./Demo相关参数)
+> 如果要使用本项目的Demo进行测试请参考[Demo相关参数](./Demo参数)
 
 ### 用户登录
 不需要传递参数
