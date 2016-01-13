@@ -15,6 +15,21 @@
 - [乐8助手](#乐8助手)
 - ...
 
+#### 卓易
+
+#### 应用汇
+
+    init.loginId = 1;
+		init.loginKey = "3c480af8";
+		init.appid = "10029900000001100299";
+		init.appkey = "QjQ5Q0VERDZCREI0NUEzMDAxRThFNjIyRDgzODdDMzlBMTdDQjA3M01USTJNVE0xT1RJM01qa3dPVEV4TlRjME16a3JNVFExTmpnM05UQXdPRFU0TURneE5qUTROVFl4T0RNek5Ua3lPVGsyTkRFek9EZzJNVGt6";
+
+#### OPPO
+
+	 appKey = "c5217trjnrmU6gO5jG8VvUFU0";
+	 appSecret = "e2eCa732422245E8891F6555e999878B";
+
+
 #### 华为
 
 	init.appId = "10172150";
