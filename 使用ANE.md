@@ -28,6 +28,7 @@ ANE对所有渠道封装成了通用的事件和方法。主要包括`初始化`
 	init.appId = "xxx";
 	init.appKey = "xxx";
 	sdk.init(JSON.stringify(init));
+	//sdk.init()    如果不需要代码中传参，直接调用初始化方法
 
 初始化完成后会触发事件，并返回相关json数据，根据`data/error`判断成功失败。之后再进行下一步操作
 
